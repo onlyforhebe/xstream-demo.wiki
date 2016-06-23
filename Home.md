@@ -28,7 +28,8 @@ Welcome to the xstream-demo wiki!
 2、重写canConvert方法，return type.equals(Item.class)；
 
 3、解析XML需要重写unmarshal方法。下面是几个关键方法：
-```reader.getAttribute("tag_name")//获取属性值
+```
+reader.getAttribute("tag_name")//获取属性值
 reader.getValue()//获取tag之间的值
 reader.hasMoreChildren()//判断是否有Children
 reader.moveDown()//进入Children Tag
